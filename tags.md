@@ -15,6 +15,7 @@
 * Privacy: Specifications aiming at improving support for user privacy on the Web
 * Protocol: Defining the different protocols used on the Web
 * Security: Provides technical and policy mechanisms to improve security and enable secure cross-site communications for applications on the Web
+* Sustainability: Specifications providing recommendations related to sustainability
 * Web API: Specifications providing APIs to allow Web applications to access specific features or data
 * Web Fonts: How fonts are specified, used for presenting text, and automatically downloaded on demand
 * WoT: Provides interoperability across Internet of Things (IoT) Platforms and application domains
